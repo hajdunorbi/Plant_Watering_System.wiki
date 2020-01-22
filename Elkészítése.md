@@ -32,7 +32,7 @@ Végül az Ethernet kábeles összeköttetés mellett döntöttünk, és így a 
 Kicsit macerás megoldás volt, hiszen több segédprogramot is le kellett tölteni hozzá, hogy megtaláljuk a raspberry pi-nk ip címét, illetve létre kellett hozni az SD kártyán egy kiterjesztés nélküli ssh fájlt, de így nem volt szükség külön egér, monitor, és billntyű csatlakoztatására.  
 
 ### Január 6-10.
-**Tesztelési fázis**
+**Tesztelési és Kódírási fázis**
 
 Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerüt megtalálni, a számunkra szükséges pin-eket, amiket a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
 

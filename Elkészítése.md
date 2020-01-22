@@ -9,7 +9,7 @@ Hosszas keresgélés után sikerült megtalálni minden szükséges alkatrészt,
 ### November 21.
 **Tervezési fázis**
 
-Az alkatrészek részben megérkeztek, így kezdetét vehette a tervezési fázis. Hosszas tervezgetés után végül a következő áramkör megvalósítása melett döntöttünk:
+Az alkatrészek részben megérkeztek, így kezdetét vehette a tervezési fázis. Hosszas tervezgetés után végül a következő áramkör megvalósítása mellett döntöttünk:
 * output rész
 ![áramkör](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/%C3%A1ramk%C3%B6r.jpg)
 * input rész
@@ -35,14 +35,14 @@ A nedvességszenzort két fő részre tudjuk osztani: az érzékelő és a hozz�
 ### December 13.
 **Raspberry Pi beüzemelése**
 
-Az első alkalmazni kívánt SD kártyát sajnos sikerült tönkretenni a Raspbian operációs rendszer telepítésekor, de a második kártyával már sikeresen jártunk, és márcsak arra kellett megoldást találni, hogy valahogyan össze tudjuk kapcsolni a raspberry pi-nket a laptoppal.  
+Az első alkalmazni kívánt SD kártyát sajnos sikerült tönkretenni a Raspbian operációs rendszer telepítésekor, de a második kártyával már sikeresen jártunk, és már csak arra kellett megoldást találni, hogy valahogyan össze tudjuk kapcsolni a raspberry pi-nket a laptoppal.  
 Végül az Ethernet kábeles összeköttetés mellett döntöttünk, és így a VNC Viewer alkalmazás segítségével sikerült megosztani a raspberry pi képét a laptopunkkal.  
-Kicsit macerás megoldás volt, hiszen több segédprogramot is le kellett tölteni hozzá, hogy megtaláljuk a raspberry pi-nk ip címét, illetve létre kellett hozni az SD kártyán egy kiterjesztés nélküli ssh fájlt, de így nem volt szükség külön egér, monitor, és billntyű csatlakoztatására.  
+Kicsit macerás megoldás volt, hiszen több segédprogramot is le kellett tölteni hozzá, hogy megtaláljuk a raspberry pi-nk ip címét, illetve létre kellett hozni az SD kártyán egy kiterjesztés nélküli ssh fájlt, de így nem volt szükség külön egér, monitor, és billentyű csatlakoztatására.  
 
 ### Január 6-10.
 **Tesztelési és Kódírási fázis**
 
-Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerüt megtalálni, a számunkra szükséges pin-eket, amiket a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
+Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerült megtalálni, a számunkra szükséges pin-eket, amiket a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
 
 * _narancssárga kábel: a nedvességszenzorból érkezik, és egy az egybe rá van kötve a raspberry pi 3.3 V-os pin-jére_
 * _sárga kábel: szintén a nedvességszenzorból érkezik, amelyet egy GROUND pin-re kötöttünk_
@@ -51,4 +51,12 @@ Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elk
 * _barna kábel: vízpumpából érkezik, ezt is szintén egy programozható GPIO(26) pin-re kötöttünk_
 
 ![kábelezés](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/k%C3%A1belez%C3%A9s.png)
+
+A kódírás szempontjából 4 dolognak kellett utána járnunk: 
+* _GPIO beállításai, melyeknél egy-egy változót kellett létrehozni, majd ezeket a változókat megfelelő számú pin-re beállítani és input/output értékeket hozzájuk rendelni_
+* _Vízpumpa és nedvességszenzor működtetése_
+* _Fájlba írás menete/szintaxisa_
+* _E-mail küldés paraméterei/menete/szintaxisa_
+
+Mindezen megszerzett információ után, már nem volt más hátra, csak összeállítani a működő program kódot, melynek linkje [itt](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/moisture.py) található.
 

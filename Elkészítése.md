@@ -19,9 +19,11 @@ ennél a résznél nem volt sok dolgunk, hiszen néhány alkatrész és kábel �
 ### November 28.
 **Megvalósítási fázis**
 
-* output
+* output  
+
 ![output](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/output.jpg)
-* input
+* input  
+A nedvességszenzor két fő részre tudjuk osztani: az érzékelő és a hozzá kapcsolódó összekötő panel, melyen az érzékelő érzékenységét tudjuk állítani egy csavarhúzó segítségével. Maga a nedvességszenzort a raspberry pi 3.3 Voltos pin-jéről tápláltuk meg. A nedvességszenzor a raspberry pi-vel digitális jelekkel kommunikál, tehát vagy 3.3V vagy 0V értéket küld.
 ![input](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/input.jpg)
 
 ### December 13.

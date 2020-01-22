@@ -25,9 +25,16 @@ ennél a résznél nem volt sok dolgunk, hiszen néhány alkatrész és kábel �
 ![input](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/input.jpg)
 
 ### December 13.
+**Raspberry Pi beüzemelése**
+
+Az első alkalmazni kívánt SD kártyát sajnos sikerült tönkretenni a Raspbian operációs rendszer telepítésekor, de a második kártyával már sikeresen jártunk, és márcsak arra kellett megoldást találni, hogy valahogyan össze tudjuk kapcsolni a raspberry pi-nket a laptoppal.  
+Végül az Ethernet kábeles összeköttetés mellett döntöttünk, és így a VNC Viewer alkalmazás segítségével sikerült megosztani a raspberry pi képét a laptopunkkal.  
+Kicsit macerás megoldás volt, hiszen több segédprogramot is le kellett tölteni hozzá, hogy megtaláljuk a raspberry pi-nk ip címét, illetve létre kellett hozni az SD kártyán egy kiterjesztés nélküli ssh fájlt, de így nem volt szükség külön egér, monitor, és billntyű csatlakoztatására.  
+
+### Január 6-10.
 **Tesztelési fázis**
 
-Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerüt megtalálni, a számunkra szükséges pin-eket, amelyek a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
+Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerüt megtalálni, a számunkra szükséges pin-eket, amiket a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
 
 * _narancssárga kábel: a nedvességszenzorból érkezik, és egy az egybe rá van kötve a raspberry pi 3.3 V-os pin-jére_
 * _sárga kábel: szintén a nedvességszenzorból érkezik, amelyet egy GROUND pin-re kötöttünk_
@@ -36,3 +43,4 @@ Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elk
 * _barna kábel: vízpumpából érkezik, ezt is szintén egy programozható GPIO(26) pin-re kötöttünk_
 
 ![kábelezés](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/k%C3%A1belez%C3%A9s.png)
+

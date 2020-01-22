@@ -10,4 +10,5 @@ Hosszas keresgélés után sikerült megtalálni minden szükséges alkatrészt,
 * **Tervezési fázis**
 
 Az alkatrészek részben megérkeztek, így kezdetét vehette a tervezési fázis. Hosszas tervezgetés után végül a következő áramkör megvalósítása melett döntöttünk:
+https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/%C3%A1ramk%C3%B6r.jpg
 

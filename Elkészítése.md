@@ -19,11 +19,17 @@ ennél a résznél nem volt sok dolgunk, hiszen néhány alkatrész és kábel �
 ### November 28.
 **Megvalósítási fázis**
 
-* output  
+* output
 
+A fent reprezentált rajz alapján került megvalósításra az output. A raspberry pi egy digitális kimenetele csatlakozik egy 1kOhm-os ellenálláson keresztül a Power MosFET gate lábára. Nálunk a FET kapcsolóként funkciónál, tehát amint megkapja a 3.3V-os jelet, kinyit és ezzel zárja az áramkört, amivel beindítja a vízpumpát. A vízpumpát azért egy 12V-os (állítható) tápról hajtunk meg, mert a raspberry pi nem bírta volna megfelelően kiszolgálni. A vízpumpával párhuzamosan kötöttünk egy diódát, azért, hogy ha a FET kikapcsol, akkor a motorban lévő tekercs visszarúg és ezt szándékoztuk kiküszöbölni.
+
+  
 ![output](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/output.jpg)
-* input  
-A nedvességszenzor két fő részre tudjuk osztani: az érzékelő és a hozzá kapcsolódó összekötő panel, melyen az érzékelő érzékenységét tudjuk állítani egy csavarhúzó segítségével. Maga a nedvességszenzort a raspberry pi 3.3 Voltos pin-jéről tápláltuk meg. A nedvességszenzor a raspberry pi-vel digitális jelekkel kommunikál, tehát vagy 3.3V vagy 0V értéket küld.
+* input
+
+A nedvességszenzort két fő részre tudjuk osztani: az érzékelő és a hozzá kapcsolódó összekötő panel, melyen az érzékelő érzékenységét tudjuk állítani egy csavarhúzó segítségével. Magát a nedvességszenzort a raspberry pi 3.3V pin-jéről tápláltunk meg. A nedvességszenzor a raspberry pi-vel digitális jeleken keresztül kommunikál, tehát vagy 3.3V-os vagy 0V-os értéket küld.
+
+  
 ![input](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/input.jpg)
 
 ### December 13.

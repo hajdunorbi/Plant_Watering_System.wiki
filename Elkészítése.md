@@ -27,9 +27,10 @@ ennél a résznél nem volt sok dolgunk, hiszen néhány alkatrész és kábel �
 ### December 13.
 * **Tesztelési fázis**
 Miután a kivitelezés megtörtént, minden rendelkezésre állt ahhoz, hogy elkezdjük csatlakoztatni a raspberry pi-hez a kész komponenseket. Hosszas keresgélés után sikerüt megtalálni, a számunkra szükséges pin-eket, amelyek a lentebb látható képen különböző színű, vastag téglalapok jelölnek.
-* narancssárga kábel: a nedvességszenzorból érkezik, és egy az egybe rá van kötve a raspberry pi 3.3 V-os pin-jére
-* sárga kábel: a nedvességszenzorból érkezik, amelyet egy GROUND pin-re kötöttünk
-* zöld kábel: szintén a nedvességszenzorból érketik, ezt pedig egy programozható GPIO(21) pin-re kötöttünk
-* barna kábel: vízpumpából érkezik, ezt is egy programozható GPIO(26) pin-re kötöttünk
+* _narancssárga kábel: a nedvességszenzorból érkezik, és egy az egybe rá van kötve a raspberry pi 3.3 V-os pin-jére_
+* _sárga kábel: szintén a nedvességszenzorból érkezik, amelyet egy GROUND pin-re kötöttünk_
+* _fekete kábel: vízpumpából érkezik, amelyet szintén egy GROUND pin-re kötöttünk_
+* _zöld kábel: a nedvességszenzorból érkezik, ezt egy programozható GPIO(21) pin-re kötöttünk_
+* _barna kábel: vízpumpából érkezik, ezt is szintén egy programozható GPIO(26) pin-re kötöttünk_
 
 ![kábelezés](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/Kepek/k%C3%A1belez%C3%A9s.png)

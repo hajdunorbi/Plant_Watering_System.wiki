@@ -58,5 +58,5 @@ A kódírás szempontjából 4 dolognak kellett utána járnunk:
 * _Fájlba írás menete/szintaxisa_
 * _E-mail küldés paraméterei/menete/szintaxisa_
 
-Mindezen megszerzett információ után, már nem volt más hátra, csak összeállítani a működő program kódot, melynek linkje [itt](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/moisture.py) található.
+Mindezen megszerzett információ után, már nem volt más hátra, csak összeállítani a működő program kódot, melynek linkje [itt](https://github.com/hajdunorbi/Plant_Watering_System/blob/master/AutomataOntozoRendszer.py) található.
 

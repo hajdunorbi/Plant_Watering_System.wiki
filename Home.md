@@ -10,5 +10,5 @@ Beadandó feladatnak egy automatizált öntözőrendszert készítettünk, mely 
 * Diode
 * Resistor
 # Dokumentációk:
-* Elkészítésének folyamata itt
+* Elkészítésének folyamata [itt](https://github.com/hajdunorbi/Plant_Watering_System/wiki/Elk%C3%A9sz%C3%ADt%C3%A9se)
 * Működésének leírása itt
